@@ -92,10 +92,9 @@ const fazlahmad = {
 
 <h2>⚡ GitHub Activity</h2>
 
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=FazlahmadHotaki&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true"
-  alt="Fazlahmad Hotaki GitHub Activity Graph"
-/>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=FazlahmadHotaki&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&sideNums=58A6FF&currStreakLabel=58A6FF&sideLabels=FFFFFF&dates=8B949E&hide_border=true" alt="Blue Streak" />
+</p>
 
 </div>
 </div>
