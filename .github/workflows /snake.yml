@@ -3,7 +3,7 @@ name: Generate contribution snake
 on:
   schedule:
     - cron: "0 0 * * *" # daily at midnight UTC
-  workflow_dispatch: # adds a manual "Run workflow" button
+  workflow_dispatch: # manual "Run workflow" button
 
 permissions:
   contents: write
@@ -17,7 +17,7 @@ jobs:
       - name: Generate snake SVGs
         uses: Platane/snk@v3
         with:
-          github_user_name: FazlahmadHotaki  # ← CHANGE THIS
+          github_user_name: FazlahmadHotaki
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#ff6b35
