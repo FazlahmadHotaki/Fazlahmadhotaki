@@ -1,7 +1,7 @@
 <!-- README.md — Fazlahmad Hotaki -->
 <!-- For green theme -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0096c7&text=Fazlahmad%20Hotaki&section=header&reversal=true&textBg=false&fontColor=ee9b00&fontAlign=50&animation=twinkling&rotate=0&stroke=f8f9fa&strokeWidth=5&fontSize=60&desc=Front%20End%20Developer%20|%20JavaScript%20Enginner%20|%20React&descSize=18&descAlign=50&fontAlignY=35&descAlignY=54">
+
 <td width="35%" valign="center" align="center">
       <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" alt="Coding" width="320" style="border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.3);" />
       <div align="center">
@@ -118,6 +118,31 @@ const fazlahmad = {
   width="100%"
   style="border-radius: 12px; filter: drop-shadow(0 0 20px rgba(88,166,255,0.2));"
 />
+
+</div>
+<div align="center">
+
+  <h2>🐍 My Contributions 🐍</h2>
+
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/FazlahmadHotaki/FazlahmadHotaki/output/github-snake-dark.svg"
+    />
+
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/FazlahmadHotaki/FazlahmadHotaki/output/github-snake.svg"
+    />
+
+    <img
+      alt="GitHub contribution snake"
+      src="https://raw.githubusercontent.com/FazlahmadHotaki/FazlahmadHotaki/output/github-snake.svg"
+    />
+
+  </picture>
+
+  <br/><br/>
 
 </div>
 
