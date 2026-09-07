@@ -58,7 +58,7 @@ const fazlahmad = {
 
 
 
-> 💡 * - ⚛️ React.js <br> - 📘 TypeScript  🔗 Type Speed Project: https://fazlahmadhotaki.github.io/Type-Test-Project/ *
+> 💡 * - ⚛️ React.js <br> - 📘 TypeScript  🔗 Typeing Project: https://typetone-five.vercel.app/ *
 -
 ## 🛠️ Skills
 
