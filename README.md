@@ -1,159 +1,117 @@
-<!-- README.md — Fazlahmad Hotaki -->
-<!-- For green theme -->
+<!-- Banner -->
 <div align="center">
-
-<td width="35%" valign="center" align="center">
-      <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" alt="Coding" width="320" style="border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.3);" />
-      <div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Fazlahmad+Hotaki+%F0%9F%91%8B;Frontend+Developer;React+%26+Next.js+Developer;Building+modern+web+experiences" alt="Typing introduction" />
 </div>
-      <br><br>
 
-      
-  <!-- Profile badges -->
- <div align="center">
+<h3 align="center">
+  Frontend developer from Herat, Afghanistan 🇦🇫<br>
+  Turning ideas into fast, accessible, and responsive digital products.
+</h3>
 
-<p>
-  <img src="https://cdn.simpleicons.org/googlemaps/58A6FF" width="18">
-  <b> Afghanistan</b>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/freelancer/58A6FF" width="18">
-  <b> Freelance Developer</b>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/clockify/58A6FF" width="18">
-  <b> 2+ Years Experience</b>
+<p align="center">
+  <a href="https://github.com/FazlahmadHotaki">
+    <img src="https://img.shields.io/badge/GitHub-FazlahmadHotaki-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/fazlahmad-hotaki-3b5498367">
+    <img src="https://img.shields.io/badge/LinkedIn-Fazlahmad%20Hotaki-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:fazlahmadhotaki7@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
-</div>
-
-
-  <!-- Typing line -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2E8B57&center=true&vCenter=true&width=600&lines=Frontend+Developer;React+Learner;Never+Give+Up!" alt="typing" />
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=FazlahmadHotaki&style=for-the-badge&color=58A6FF&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
 ---
+
 ## 👨‍💻 About Me
 
-```javascript
+```typescript
 const fazlahmad = {
-  location: "Herat, Afghanistan 🇦🇫",
+  location: "Herat, Afghanistan",
   role: "Frontend Developer",
-  experience: "2+ Years",
-  currentlyLearning: ["React.js", "TypeScript"],
-  passions: [
-    "Building Responsive Websites",
-    "Creating Modern UI",
-    "Improving User Experience",
-    "Writing Clean Code"
+  experience: "2+ years",
+  focus: ["React.js", "Next.js", "TypeScript"],
+  interests: [
+    "Modern UI design",
+    "Responsive websites",
+    "Accessible experiences",
+    "Clean and maintainable code"
   ],
-  goal: "Develop fast, accessible, and scalable web applications."
+  goal: "Build products that feel simple, fast, and useful.",
 };
 ```
 
-> 💡 *I enjoy transforming ideas into modern, fast, and responsive web experiences.*
+- ⚛️ Building applications with **React.js, Next.js, and TypeScript**
+- 🌱 Continuously learning modern frontend architecture
+- 🎨 Focused on polished, responsive, and accessible interfaces
+- 🤝 Open to freelance work and collaborative projects
 
 ---
 
-## 🚀 Current Focus
-
-
-
-> 💡 * - ⚛️ React.js <br> - 📘 TypeScript  🔗 Typeing Project: https://typetone-five.vercel.app/ *
--
-## 🛠️ Skills
-
-**Core , Frameworks & Tools**  
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,next,js,ts,html,css,bootstrap,tailwind,npm,vscode,vite,git,github" alt="Tech Stack" />
-	<a href="https://www.gitkraken.com/" target="_blank">
-  <img src="https://cdn.simpleicons.org/gitkraken" width="48" height="48" alt="GitKraken"/>
-</a>
-</p>
-
-<br>
-<br>
-
-
-
-
-
-
-
-
-
-
-
-	
-
-
-<!-- CONTRIBUTION GRID -->
-<div align="center">
- <div align="center">
-
-<h2>⚡ GitHub Activity</h2>
+## 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=FazlahmadHotaki&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&sideNums=58A6FF&currStreakLabel=58A6FF&sideLabels=FFFFFF&dates=8B949E&hide_border=true" alt="Blue Streak" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,git,github,vscode,vite,npm&perline=7" alt="Tech stack" />
 </p>
 
-</div>
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
 
-<!-- DIVIDER -->
-<div align="center"> 
+---
 
+## 🚀 Featured Projects
 
+| Project | Description | Stack |
+|---|---|---|
+| [Payam](https://github.com/FazlahmadHotaki/Payam) | A TypeScript application for modern digital communication. | TypeScript |
+| [Hotak Real Estate](https://github.com/FazlahmadHotaki/Hotak-Real-Estate) | Real-estate application with a polished product experience. | TypeScript |
+| [MotorSycle Store](https://github.com/FazlahmadHotaki/MotorSycle-Store) | A storefront project for browsing and displaying vehicles. | Web Technologies |
+| [TypeTone](https://typetone-five.vercel.app/) | Typing experience project focused on speed and interaction. | React, JavaScript |
+| [Code Editor](https://fazlahmadhotaki.github.io/Code-Editor/) | Browser-based code editing environment. | HTML, CSS, JavaScript |
 
-<br><br>
+<p align="center">
+  <a href="https://github.com/FazlahmadHotaki?tab=repositories">
+    <img src="https://img.shields.io/badge/View_All_Repositories-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="View repositories" />
+  </a>
+</p>
 
-## 📊 Contribution Activity
+---
 
-<div align="center">
+## 📊 GitHub Statistics
 
-<div style="background: rgba(13,17,23,0.8); backdrop-filter: blur(10px); padding: 25px; border-radius: 20px; border: 2px solid rgba(88,166,255,0.3); box-shadow: 0 0 40px rgba(88,166,255,0.1);">
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=FazlahmadHotaki&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FazlahmadHotaki&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+</p>
 
-<img 
-  src="https://ghchart.rshah.org/58A6FF/FazlahmadHotaki"
-  alt="Fazlahmad Hotaki GitHub Contribution Activity"
-  width="100%"
-  style="border-radius: 12px; filter: drop-shadow(0 0 20px rgba(88,166,255,0.2));"
-/>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=FazlahmadHotaki&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 
-</div>
-<div align="center">
+<p align="center">
+  <img src="https://ghchart.rshah.org/58A6FF/FazlahmadHotaki" alt="Fazlahmad Hotaki GitHub contribution chart" />
+</p>
 
-  <h2>🐍 My Contributions 🐍</h2>
+---
 
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/FazlahmadHotaki/FazlahmadHotaki/output/github-snake-dark.svg"
-    />
+## 🤝 Let's Connect
 
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/FazlahmadHotaki/FazlahmadHotaki/output/github-snake.svg"
-    />
+<p align="center">
+  I enjoy building useful products and meeting developers from around the world.
+  <br />
+  If you'd like to collaborate, have a project in mind, or just want to say hello—reach out!
+</p>
 
-    <img
-      alt="GitHub contribution snake"
-      src="https://raw.githubusercontent.com/FazlahmadHotaki/FazlahmadHotaki/output/github-snake.svg"
-    />
-
-  </picture>
-
-  <br/><br/>
-
-</div>
-
-</div>
-
-</div>
-
-
-
-### 📫 How to reach me:
-
-- 📧 Email: **fazlahmadhotaki7@gmail.com**
-- 💼 LinkedIn: [Fazlahmad Hotaki](https://www.linkedin.com/in/fazlahmad-hotaki-3b5498367)
-- 🐙 GitHub: [fazlahmadhotaki](https://github.com/fazlahmadhotaki)
+<p align="center">
+  <a href="mailto:fazlahmadhotaki7@gmail.com">Email</a> •
+  <a href="https://www.linkedin.com/in/fazlahmad-hotaki-3b5498367">LinkedIn</a> •
+  <a href="https://github.com/FazlahmadHotaki">GitHub</a>
+</p>
